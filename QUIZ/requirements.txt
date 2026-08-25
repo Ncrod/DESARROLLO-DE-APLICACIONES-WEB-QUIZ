@@ -1,0 +1,5 @@
+Django==6.1
+dnspython==2.8.0
+mongoengine==0.29.3
+pymongo==4.17.0
+python-dotenv==1.2.3
